@@ -3,7 +3,7 @@ import org.bxteam.quark.gradle.QuarkModule
 import org.bxteam.quark.gradle.ServerPlatform
 
 plugins {
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
     id("de.eldoria.plugin-yml.paper") version "0.9.0"
     id("xyz.jpenilla.run-paper") version "3.1.0"
     id("com.gradleup.shadow") version "9.6.1"
