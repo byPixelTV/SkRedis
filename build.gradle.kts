@@ -81,7 +81,7 @@ repositories {
     }
 }
 
-val skriptVersion = "2.17.1"
+val skriptVersion = "2.17.2"
 
 dependencies {
     library(kotlin("stdlib"))
