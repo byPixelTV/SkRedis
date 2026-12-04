@@ -91,7 +91,7 @@ dependencies {
 
     library("dev.dejvokep:boosted-yaml:1.3.8")
     library("net.axay:kspigot:1.22.0")
-    library("io.github.classgraph:classgraph:6.0.2")
+    library("io.github.classgraph:classgraph:6.0.3")
     quark("dev.bypixel:LettuceWrapper:0.5.2") {
         exclude(group = "io.netty", module = "netty-common")
         // Paper's plugin loader supplies Kotlin stdlib, and Paper supplies SLF4J and JSpecify.
