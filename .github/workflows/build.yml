@@ -13,8 +13,8 @@ on:
 
 jobs:
   build_release:
-    runs-on: self-hosted
-
+    runs-on: ubuntu-latest
+    
     steps:
       - name: Checkout
         uses: actions/checkout@v7
